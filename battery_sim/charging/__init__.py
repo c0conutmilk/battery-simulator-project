@@ -1,0 +1,2 @@
+from battery_sim.charging.fast_charge import duration_fast_charge_possible
+from battery_sim.charging.charge_time import charge_time_needed

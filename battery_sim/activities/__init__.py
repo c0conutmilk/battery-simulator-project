@@ -1,0 +1,1 @@
+from battery_sim.activities.simulate import simulate_activity
