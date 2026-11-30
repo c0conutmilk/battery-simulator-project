@@ -1,6 +1,6 @@
 # Battery Simulator
 
-A simple Python simulation of a battery that can be charged, used, or left idle. It tracks charge, temperature, time, and battery health.
+A simple Python simulation of a battery that can be charged, used, or left idle. It tracks charge, temperature, time, and battery health. Project 1 of ESC180 for Engineering Science Year 1
 
 ## Run it
 
